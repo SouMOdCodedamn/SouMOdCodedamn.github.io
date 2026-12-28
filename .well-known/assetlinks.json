@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.soumodcodedamn.folkfintech",
+      "sha256_cert_fingerprints": [
+        "83:DE:52:0A:7C:DA:5E:47:08:19:DB:45:A5:09:CA:60:E6:3E:24:F8:1C:CC:71:EC:6A:86:F0:70:B3:90:E6:42"
+      ]
+    }
+  }
+]
